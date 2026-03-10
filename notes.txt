@@ -1,0 +1,6 @@
+Project Notes
+=============
+- Initial setup complete
+- Added core features
+- Performance review needed
+- Team sync scheduled
