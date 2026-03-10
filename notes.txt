@@ -5,3 +5,5 @@ Project Notes
 - Performance review needed
 - Team sync scheduled
 - Database optimization completed
+- Security review completed
+- Access control updated
