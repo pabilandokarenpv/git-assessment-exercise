@@ -5,3 +5,5 @@ Project Notes
 - Performance review needed
 - Team sync scheduled
 - Database optimization completed
+- Login feature in progress
+- Authentication module added
